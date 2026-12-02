@@ -1,0 +1,19 @@
+# spider_seg.yaml
+#path:  #~/Library/CloudStorage/OneDrive-SAPSE/Portugal/Code/YOLO
+train: datasets/to_train/train
+val: datasets/to_train/valid
+
+nc: 2  # number of classes
+names: ['H', 'Hs']  # class names
+
+# Audio processing parameters (shared across create_data_yolo.py, infer_yolo.py, train_yolo.py)
+segment_duration: 3  # segment duration in seconds
+stride: 3  # stride in seconds
+nfft: 512
+hoplength: 64
+frequencylimit_Hz: 500
+sample_rate: 4000
+cmap: 'magma'  # spectrogram colormap: 'gray', 'magma', 'jet', etc. 
+zoom_enabled: false
+zoom_target_height: 64
+zoom_target_width: 192
